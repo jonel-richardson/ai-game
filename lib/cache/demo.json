@@ -1,0 +1,42 @@
+{
+  "mode": "family",
+  "players": ["Alex", "Sam", "Riley"],
+  "scene": {
+    "title": "The Pantry Heist",
+    "setup": "Tonight, in the room you're standing in right now, a crime has been committed. Someone swiped the last batch of fresh-baked cookies from the kitchen counter and one of you is the culprit. The rest of you have been deputized as Cookie Detectives. Find the thief before the milk goes warm."
+  },
+  "roles": [
+    {
+      "player": "Alex",
+      "role": "The Cookie Thief",
+      "mission": "You did it. The crumbs are still on your sleeve. Your mission: deflect every accusation with a wholesome alibi. Try to make at least two other people look guiltier than you. Whatever you do, do not say the word 'cookie' before the reveal."
+    },
+    {
+      "player": "Sam",
+      "role": "The Lead Detective",
+      "mission": "You've been on the case for hours. Your mission: ask every other player one suspicious question during the first challenge. Bonus points if you can get someone to laugh while answering."
+    },
+    {
+      "player": "Riley",
+      "role": "The Reluctant Witness",
+      "mission": "You saw something. You're not sure what. Your mission: tell one obviously fake detail about the crime scene during every challenge and see if anyone catches it."
+    }
+  ],
+  "challenge1": {
+    "title": "The Alibi Round",
+    "prompt": "Pass the phone around. When it's your turn, you have 20 seconds to explain exactly where you were when the cookies disappeared. The group can ask one follow-up question. No repeating someone else's location."
+  },
+  "twist": {
+    "title": "The Crumb Trail",
+    "reveal": "Plot twist: a trail of crumbs has just been discovered leading from the kitchen to somebody's chair. Everyone now has to point at the chair they think the trail ends at without speaking. Whoever gets pointed at the most is the prime suspect for the rest of the game."
+  },
+  "challenge2": {
+    "title": "The Lie Detector",
+    "prompt": "Each player tells two true things and one lie about their week. The group votes on which was the lie. The thief gets one free pass to lie about everything. Detectives, take notes."
+  },
+  "reveal": {
+    "traitor": "Alex",
+    "groupTitle": "The Pantry Patrol",
+    "summary": "The cookies are gone, the case is closed, and the crumbs never lie. Alex was the Cookie Thief all along, hiding in plain sight with a sleeve full of evidence. Whether you caught them or not, you played like a true Pantry Patrol. The kitchen is safe again. Until tomorrow's brownies."
+  }
+}
